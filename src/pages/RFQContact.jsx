@@ -5,21 +5,21 @@ export default function RFQContact() {
     <>
       
 
-<section className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-32">
-<div className="md:col-span-7">
-<p className="font-label text-xs tracking-[0.3em] text-primary mb-6 uppercase">System Phase: Engagement</p>
-<h1 className="font-headline text-6xl md:text-8xl font-bold leading-[0.9] tracking-tighter mb-8 text-on-surface">
+<section className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20 md:mb-32">
+<div className="md:col-span-12 lg:col-span-7">
+<p className="font-label text-[10px] md:text-xs tracking-[0.3em] text-primary mb-6 uppercase">System Phase: Engagement</p>
+<h1 className="font-headline text-5xl md:text-8xl font-bold leading-[0.9] tracking-tighter mb-8 text-on-surface">
                     PRECISION <br/> PROCUREMENT.
                 </h1>
-<p className="font-body text-xl text-on-surface-variant max-w-xl leading-relaxed">
+<p className="font-body text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
                     Initiate the manufacturing protocol. Our engineers review all technical schematics within 24 hours of submission.
                 </p>
 </div>
-<div className="md:col-span-5 flex flex-col justify-end">
+<div className="md:col-span-12 lg:col-span-5 flex flex-col justify-end">
 <div className="p-8 bg-surface-container-low border-l-4 border-primary">
 <p className="font-label text-[10px] text-outline mb-2 uppercase">Current Tolerance Standard</p>
-<p className="font-headline text-3xl font-medium text-on-surface">&#xb1;0.001MM</p>
-<div className="mt-4 flex gap-4 text-[10px] font-label text-outline uppercase tracking-widest">
+<p className="font-headline text-2xl md:text-3xl font-medium text-on-surface">±0.001MM</p>
+<div className="mt-4 flex flex-wrap gap-4 text-[9px] md:text-[10px] font-label text-outline uppercase tracking-widest">
 <span>ISO 9001</span>
 <span>AS9100D</span>
 <span>ITAR REGISTERED</span>
@@ -113,7 +113,7 @@ export default function RFQContact() {
 <span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="north_east">north_east</span>
 </div>
 <div className="font-body text-sm text-on-surface-variant space-y-1">
-<p>Schaffhauserstrasse 550, 8052 Z&#xfc;rich, Switzerland</p>
+<p>Schaffhauserstrasse 550, 8052 Zürich, Switzerland</p>
 <p>+41 44 317 21 11</p>
 </div>
 </div>

@@ -5,28 +5,28 @@ export default function AboutFacilities() {
     <>
       
 
-<section className="relative h-[921px] flex items-end px-12 pb-24 overflow-hidden bg-surface-dim">
+<section className="relative min-h-[500px] md:h-[921px] flex items-end px-6 md:px-12 pb-16 md:pb-24 overflow-hidden bg-surface-dim py-24 md:py-0">
 <div className="absolute inset-0 z-0">
 <img alt="Engineering Heritage" className="w-full h-full object-cover opacity-50 grayscale" data-alt="Monochromatic macro shot of heavy industrial turbine blades with atmospheric smoke and dramatic top-down lighting in a dark factory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBekvCfLEyBUb0nCDgFzRnVsulS_AtRlfRaWASiT-9geFbHLJisVeEzp3Ei9Q8_ijnlLTg-FK1Tfg7WEy3dkSrRnsrPe2wcsQb9EbI9_eVw1gCY0COBWHNwk4DbO1xqwsGI753GrfrpgC-sgIfD0ayHrD0iVr8P2RsJpOsIZR8cJoFM1SkH-dMF9MDxDJkneddggagKTk6Ya5JeOML6YvHYSdM6XsJ181urq_Bi4MdLe4D9RUj-vv05DywnAvdBjcbHZrusjYS_hXbj"/>
 <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"/>
 </div>
 <div className="relative z-10 max-w-5xl">
 <div className="flex items-center gap-4 mb-6">
-<div className="h-[1px] w-12 bg-primary"/>
-<span className="text-primary font-label text-xs uppercase tracking-[0.3em]">EST. 1984 | LEGACY OF RIGOR</span>
+<div className="h-[1px] w-8 md:w-12 bg-primary"/>
+<span className="text-primary font-label text-[10px] md:text-xs uppercase tracking-[0.3em]">EST. 1984 | LEGACY OF RIGOR</span>
 </div>
-<h1 className="font-headline text-7xl md:text-9xl font-bold leading-[0.9] uppercase tracking-tighter mb-8">
+<h1 className="font-headline text-5xl md:text-7xl lg:text-9xl font-bold leading-[0.9] uppercase tracking-tighter mb-8">
                     Defining the <br/><span className="text-primary">New Standard</span>
 </h1>
-<div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-<p className="text-on-surface-variant text-xl font-light leading-relaxed">
+<div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start">
+<p className="text-on-surface-variant text-lg md:text-xl font-light leading-relaxed">
                         Four decades of uncompromising precision. Nexatech Engineering transforms complex mechanical challenges into streamlined manufacturing realities through high-precision machining and automated assembly.
                     </p>
 <div className="technical-overlay p-6 border-l-2 border-primary">
-<p className="text-xs text-monospaced text-primary mb-2 uppercase tracking-widest">Global Operations Metric</p>
+<p className="text-[10px] text-primary mb-2 uppercase tracking-widest font-label">Global Operations Metric</p>
 <div className="flex justify-between items-end">
-<span className="font-headline text-5xl font-bold">120K</span>
-<span className="text-xs text-slate-500 uppercase tracking-widest pb-2 text-right">Sq. Ft. Dedicated <br/>Precision Surface</span>
+<span className="font-headline text-4xl md:text-5xl font-bold">120K</span>
+<span className="text-[10px] text-slate-500 uppercase tracking-widest pb-2 text-right">Sq. Ft. Dedicated <br/>Precision Surface</span>
 </div>
 </div>
 </div>

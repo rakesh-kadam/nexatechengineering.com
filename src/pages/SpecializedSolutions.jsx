@@ -5,20 +5,20 @@ export default function SpecializedSolutions() {
     <>
       
 
-<section className="relative h-[716px] flex items-end px-12 pb-24 overflow-hidden">
+<section className="relative min-h-[500px] md:h-[716px] flex items-end px-6 md:px-12 pb-16 md:pb-24 overflow-hidden py-24 md:py-0">
 <div className="absolute inset-0 z-0">
 <img className="w-full h-full object-cover opacity-50 grayscale" data-alt="Close-up macro photography of high-precision CNC machined titanium components with architectural lighting and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNzlxyn5Jmz67zSruzgN8aaonchMjNQH7QOz3orDJpyfwJE9qXLdXNPbxncrS68kDk5PZqGy1xvYe2NfuMdAnqQOgnCvX8DL97-hOn6avl3j7NTEUTnQsACpvdfsFpDWKlVVSYAqPAwid0nlbXycMs_yHBAz1esrvyxi7Df5jsq9IyMuZLnP9XVgdWdg6-tOFpbMtXO8GW2PbJnoF31zrnMOoVp4_6II4YooSsz9ujK7gP2T89seDHBIAel96ARTabYCZbK0fPLhbF"/>
 <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"/>
 </div>
 <div className="relative z-10 max-w-4xl">
 <div className="flex items-center gap-4 mb-6">
-<span className="w-12 h-[2px] bg-primary"/>
+<span className="w-8 md:w-12 h-[2px] bg-primary"/>
 <span className="font-label text-xs tracking-[0.3em] text-primary uppercase">Sector: Advanced Manufacturing</span>
 </div>
-<h1 className="font-headline text-7xl md:text-8xl font-bold leading-[0.9] tracking-tighter uppercase mb-8">
+<h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.9] tracking-tighter uppercase mb-8">
                     Specialized<br/>Solutions
                 </h1>
-<p className="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+<p className="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">
                     Custom-engineered tooling and advanced material science for high-stakes environments. From micron-accurate fixtures to flame-retardant masterbatches.
                 </p>
 </div>
@@ -129,13 +129,13 @@ export default function SpecializedSolutions() {
 <p className="text-on-surface-variant text-lg leading-relaxed mb-10">
                         Nexatech is committed to circular engineering. 40% of our specialized polymer solutions now utilize post-industrial recycled content without compromising structural integrity or precision.
                     </p>
-<div className="grid grid-cols-2 gap-8">
+<div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
 <div className="bg-surface-container-low p-6">
-<span className="font-headline text-4xl font-bold text-primary">40%</span>
+<span className="font-headline text-3xl md:text-4xl font-bold text-primary">40%</span>
 <span className="block font-label text-[10px] text-outline uppercase mt-2 tracking-widest">Recycled Content</span>
 </div>
 <div className="bg-surface-container-low p-6">
-<span className="font-headline text-4xl font-bold text-primary">-28%</span>
+<span className="font-headline text-3xl md:text-4xl font-bold text-primary">-28%</span>
 <span className="block font-label text-[10px] text-outline uppercase mt-2 tracking-widest">Carbon Footprint</span>
 </div>
 </div>
@@ -160,18 +160,18 @@ export default function SpecializedSolutions() {
 </div>
 </section>
 
-<section className="py-32 px-12 bg-surface-container-low border-t border-outline-variant/10">
+<section className="py-20 md:py-32 px-6 md:px-12 bg-surface-container-low border-t border-outline-variant/10">
 <div className="max-w-7xl mx-auto">
-<div className="flex justify-between items-end mb-16">
+<div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 gap-6">
 <div>
-<h2 className="font-headline text-4xl font-bold uppercase tracking-tighter mb-2">Technical Repository</h2>
-<p className="font-label text-xs text-outline uppercase tracking-widest">CAD Models, Whitepapers &amp; Specifications</p>
+<h2 className="font-headline text-3xl md:text-4xl font-bold uppercase tracking-tighter mb-2">Technical Repository</h2>
+<p className="font-label text-xs text-outline uppercase tracking-widest">CAD Models, Whitepapers & Specifications</p>
 </div>
-<button className="hidden md:block font-label text-[10px] text-primary uppercase tracking-[0.3em] border-b border-primary pb-1 hover:text-white hover:border-white transition-all">
+<button className="font-label text-[10px] text-primary uppercase tracking-[0.3em] border-b border-primary pb-1 hover:text-white hover:border-white transition-all">
                         View All Documentation
                     </button>
 </div>
-<div className="grid grid-cols-1 md:grid-cols-3 gap-1">
+<div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-1">
 
 <div className="bg-surface p-10 hover:bg-surface-container-high transition-colors group cursor-pointer border-r border-outline-variant/10">
 <div className="flex justify-between items-start mb-16">

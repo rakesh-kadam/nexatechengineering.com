@@ -32,30 +32,30 @@ export default function CapabilitiesDetail() {
 
 <section className="flex-1 lg:ml-80">
 
-<div className="relative h-[614px] overflow-hidden">
+<div className="relative min-h-[500px] md:h-[614px] overflow-hidden">
 <img alt="Precision Casting" className="w-full h-full object-cover grayscale opacity-40" data-alt="Macro shot of high-precision liquid aluminum being poured into a complex mold, dramatic industrial lighting with golden sparks and cool blue shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj9JfoAJjyBuHax4GpGk2psyECZ2xTsFkImyt0KyIcw1kHN49Si0-c_atbR6JLX3rRjed_i4G5feOdQ8F05BXp_UheJirNQoDPMEq9l9NTPzLXtELz18JbXfEr-EJLBgg3A27bEsjwj_msrzClCavwbNU-JtIKwZ_rVw5ktY_sCdhDcCwwKF1Dgf4361D2aDGTHWZ6pFG4WnRcvey3kuMsln9F6cCWlD2g_3VtJeLp-DLllsB9rO9-FFusKzEYUWvB4sZywfPRH04h"/>
 <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"/>
-<div className="absolute bottom-12 left-12 right-12 flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div className="absolute bottom-6 md:bottom-12 left-6 md:left-12 right-6 md:right-12 flex flex-col md:flex-row md:items-end justify-between gap-8">
 <div className="max-w-2xl">
-<span className="font-label text-sm tracking-[0.4em] text-primary uppercase mb-4 block">Division 01 // Metallurgy</span>
-<h1 className="font-headline text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none mb-6">Aluminium<br/>Castings</h1>
-<p className="font-body text-on-surface-variant max-w-lg leading-relaxed">
+<span className="font-label text-xs md:text-sm tracking-[0.4em] text-primary uppercase mb-4 block">Division 01 // Metallurgy</span>
+<h1 className="font-headline text-4xl md:text-8xl font-black uppercase tracking-tighter leading-none mb-6">Aluminium<br/>Castings</h1>
+<p className="font-body text-sm md:text-base text-on-surface-variant max-w-lg leading-relaxed">
                             Pioneering high-pressure and gravity die casting solutions with micron-level tolerances for aerospace and automotive prime contractors.
                         </p>
 </div>
-<div className="technical-overlay p-6 border border-outline-variant/20 flex flex-col gap-4 relative">
+<div className="technical-overlay p-4 md:p-6 border border-outline-variant/20 flex flex-col gap-4 relative">
 <span className="material-symbols-outlined absolute -top-2 -left-2 text-primary text-lg">add</span>
 <span className="material-symbols-outlined absolute -top-2 -right-2 text-primary text-lg">add</span>
 <span className="material-symbols-outlined absolute -bottom-2 -left-2 text-primary text-lg">add</span>
 <span className="material-symbols-outlined absolute -bottom-2 -right-2 text-primary text-lg">add</span>
 <div className="flex flex-col">
-<span className="font-label text-[10px] text-outline uppercase tracking-widest">Active Tolerance</span>
-<span className="font-headline text-2xl text-on-surface font-bold">&#xb1; 0.001 MM</span>
+<span className="font-label text-[9px] md:text-[10px] text-outline uppercase tracking-widest">Active Tolerance</span>
+<span className="font-headline text-xl md:text-2xl text-on-surface font-bold">&#xb1; 0.001 MM</span>
 </div>
 <div className="h-px bg-outline-variant/30 w-full"/>
 <div className="flex flex-col">
-<span className="font-label text-[10px] text-outline uppercase tracking-widest">Global Capacity</span>
-<span className="font-headline text-2xl text-on-surface font-bold">450K UNITS/PA</span>
+<span className="font-label text-[9px] md:text-[10px] text-outline uppercase tracking-widest">Global Capacity</span>
+<span className="font-headline text-xl md:text-2xl text-on-surface font-bold">450K UNITS/PA</span>
 </div>
 </div>
 </div>
@@ -70,18 +70,18 @@ export default function CapabilitiesDetail() {
 <h3 className="font-headline text-3xl font-bold uppercase mb-4">Precision CNC Finishing</h3>
 <p className="text-on-surface-variant leading-relaxed mb-8">Integrated 5-axis machining centers ensure every casting meets exact architectural requirements post-moulding.</p>
 </div>
-<div className="grid grid-cols-3 gap-4 border-t border-outline-variant/20 pt-8">
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-4 border-t border-outline-variant/20 pt-8">
 <div>
-<span className="block font-label text-[10px] text-outline uppercase">Axis Velocity</span>
-<span className="font-headline text-xl">120 M/MIN</span>
+<span className="block font-label text-[9px] md:text-[10px] text-outline uppercase">Axis Velocity</span>
+<span className="font-headline text-lg md:text-xl">120 M/MIN</span>
 </div>
 <div>
-<span className="block font-label text-[10px] text-outline uppercase">Tool Slots</span>
-<span className="font-headline text-xl">48+ CAR</span>
+<span className="block font-label text-[9px] md:text-[10px] text-outline uppercase">Tool Slots</span>
+<span className="font-headline text-lg md:text-xl">48+ CAR</span>
 </div>
 <div>
-<span className="block font-label text-[10px] text-outline uppercase">Spindle RPM</span>
-<span className="font-headline text-xl">18,000</span>
+<span className="block font-label text-[9px] md:text-[10px] text-outline uppercase">Spindle RPM</span>
+<span className="font-headline text-lg md:text-xl">18,000</span>
 </div>
 </div>
 </div>
@@ -194,19 +194,19 @@ export default function CapabilitiesDetail() {
 </div>
 </div>
 
-<footer className="w-full border-t border-[#333537]/20 bg-[#121416] grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-full">
+<footer className="w-full border-t border-[#333537]/20 bg-[#121416] grid grid-cols-1 md:grid-cols-3 gap-12 px-6 md:px-12 py-16 max-w-full">
 <div className="space-y-6">
-<div className="text-lg font-black text-white font-[&apos;Space_Grotesk&apos;] uppercase tracking-widest">NEXATECH</div>
-<p className="font-[&apos;Inter&apos;] text-[12px] tracking-widest uppercase text-slate-500">&#xa9; 2024 NEXATECH ENGINEERING. PRECISION ASSURED.</p>
+<div className="text-lg font-black text-white font-['Space_Grotesk'] uppercase tracking-widest">NEXATECH</div>
+<p className="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500">© 2024 NEXATECH ENGINEERING. PRECISION ASSURED.</p>
 </div>
 <div className="flex flex-col space-y-4">
-<a className="font-[&apos;Inter&apos;] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">ISO 9001 Certified</a>
-<a className="font-[&apos;Inter&apos;] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">AS9100D</a>
-<a className="font-[&apos;Inter&apos;] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Global Offices</a>
+<a className="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">ISO 9001 Certified</a>
+<a className="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">AS9100D</a>
+<a className="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Global Offices</a>
 </div>
 <div className="flex flex-col space-y-4">
-<a className="font-[&apos;Inter&apos;] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Privacy Protocol</a>
-<a className="font-[&apos;Inter&apos;] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Technical Specs</a>
+<a className="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Privacy Protocol</a>
+<a className="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Technical Specs</a>
 </div>
 </footer>
 </section>

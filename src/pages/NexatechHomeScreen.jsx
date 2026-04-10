@@ -5,20 +5,20 @@ export default function NexatechHomeScreen() {
     <>
       
 
-<section className="relative h-[921px] overflow-hidden flex items-center px-12 blueprint-grid">
+<section className="relative min-h-[600px] md:h-[921px] overflow-hidden flex items-center px-6 md:px-12 blueprint-grid py-20 md:py-0">
 <div className="absolute inset-0 z-0">
 <img className="w-full h-full object-cover opacity-40 mix-blend-luminosity" data-alt="Macro close-up of high-precision CNC machining head with cooling fluid spray and metallic debris in a dark industrial setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_Y11Yh08eJxI9GHqsL4vb9yYqkkyblLvKqCMAAMtMQEo0i7FggiWxQLqpUsPwXf2WkWfChuR0vU-JMS77yROm4UQc6ZkAMoMqIfK3H6l9Syt3VHu09nwEL8oKm4Tbj3J6T9ZCQqyv3ca-LapZwSwASugXc26PdJ0JXuzBPPriyCOCNngwHjsUYBEIVITCWu3t3dGpFv8Ivb-EAPKslhXtqHU95vu1_ZJ1b8fIMbQ-5NfhdCZNqQdMIspix5K8P6qoF62bdGwqZd--"/>
 <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"/>
 </div>
 <div className="relative z-10 max-w-5xl">
 <div className="inline-flex items-center gap-4 mb-6">
-<span className="w-12 h-[1px] bg-primary"/>
-<span className="font-label text-xs tracking-[0.3em] text-primary uppercase">Precision Engineering Standard v4.2</span>
+<span className="w-8 md:w-12 h-[1px] bg-primary"/>
+<span className="font-label text-[10px] md:text-xs tracking-[0.3em] text-primary uppercase">Precision Engineering Standard v4.2</span>
 </div>
-<h1 className="font-headline text-7xl md:text-9xl font-bold uppercase tracking-tighter leading-none mb-8 text-white">
+<h1 className="font-headline text-5xl md:text-7xl lg:text-9xl font-bold uppercase tracking-tighter leading-none mb-8 text-white">
                     Precision-as-a-Service
                 </h1>
-<p className="font-body text-xl text-on-surface-variant max-w-2xl mb-12 leading-relaxed">
+<p className="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mb-12 leading-relaxed">
                     Advanced manufacturing for high-stakes industries. Delivering micron-level tolerances across specialized components for automotive, aerospace, and energy sectors.
                 </p>
 <div className="flex gap-4">
@@ -54,12 +54,12 @@ export default function NexatechHomeScreen() {
 </section>
 
 <section className="bg-surface-container-lowest py-12 border-y border-outline-variant/10">
-<div className="px-12 flex flex-wrap justify-between items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
-<span className="font-headline text-lg font-bold tracking-widest text-on-surface-variant">BMW GROUP</span>
-<span className="font-headline text-lg font-bold tracking-widest text-on-surface-variant">TESLA ENERGY</span>
-<span className="font-headline text-lg font-bold tracking-widest text-on-surface-variant">AIRBUS DEFENSE</span>
-<span className="font-headline text-lg font-bold tracking-widest text-on-surface-variant">SIEMENS</span>
-<span className="font-headline text-lg font-bold tracking-widest text-on-surface-variant">BOEING AEROSPACE</span>
+<div className="px-6 md:px-12 flex flex-wrap justify-center md:justify-between items-center gap-8 md:gap-12 opacity-60 grayscale hover:grayscale-0 transition-all duration-500 text-center md:text-left">
+<span className="font-headline text-base md:text-lg font-bold tracking-widest text-on-surface-variant w-full md:w-auto">BMW GROUP</span>
+<span className="font-headline text-base md:text-lg font-bold tracking-widest text-on-surface-variant w-full md:w-auto">TESLA ENERGY</span>
+<span className="font-headline text-base md:text-lg font-bold tracking-widest text-on-surface-variant w-full md:w-auto">AIRBUS DEFENSE</span>
+<span className="font-headline text-base md:text-lg font-bold tracking-widest text-on-surface-variant w-full md:w-auto">SIEMENS</span>
+<span className="font-headline text-base md:text-lg font-bold tracking-widest text-on-surface-variant w-full md:w-auto">BOEING AEROSPACE</span>
 </div>
 </section>
 
@@ -132,16 +132,16 @@ export default function NexatechHomeScreen() {
 </div>
 </section>
 
-<section className="py-32 px-12 bg-surface-container-lowest relative overflow-hidden">
-<div className="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<section className="py-20 md:py-32 px-6 md:px-12 bg-surface-container-lowest relative overflow-hidden">
+<div className="absolute top-0 right-0 w-full md:w-1/2 h-full opacity-5 md:opacity-10 pointer-events-none">
 <svg className="w-full h-full stroke-primary fill-none" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
 <path d="M 50,50 L 350,50 L 350,350 L 50,350 Z" strokeWidth="0.5"/>
-<circle cx="200" cy="200" r="150" stroke-dasharray="10,10" strokeWidth="0.5"/>
+<circle cx="200" cy="200" r="150" strokeDasharray="10,10" strokeWidth="0.5"/>
 <path d="M 200,20 L 200,380 M 20,200 L 380,200" strokeWidth="0.5"/>
 </svg>
 </div>
 <div className="relative z-10 max-w-7xl mx-auto">
-<h2 className="font-headline text-5xl md:text-7xl font-bold uppercase tracking-tighter mb-24">Technical Excellence</h2>
+<h2 className="font-headline text-5xl md:text-7xl font-bold uppercase tracking-tighter mb-16 md:mb-24">Technical Excellence</h2>
 <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
 <div className="space-y-6">
 <div className="text-primary font-label text-sm tracking-[0.4em] uppercase">Calibration</div>
