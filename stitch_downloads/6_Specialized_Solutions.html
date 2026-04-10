@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#1e2022",
+                    "outline": "#8b90a0",
+                    "surface-bright": "#37393b",
+                    "error": "#ffb4ab",
+                    "surface-tint": "#a3c9ff",
+                    "surface": "#121416",
+                    "on-secondary-fixed": "#101c2c",
+                    "secondary": "#bbc7dd",
+                    "error-container": "#93000a",
+                    "primary": "#a3c9ff",
+                    "primary-fixed": "#d3e3ff",
+                    "on-secondary": "#253142",
+                    "on-primary-container": "#002a51",
+                    "on-surface-variant": "#c1c6d7",
+                    "surface-dim": "#121416",
+                    "outline-variant": "#414755",
+                    "on-tertiary-fixed-variant": "#7a3000",
+                    "on-error": "#690005",
+                    "inverse-on-surface": "#2f3133",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "tertiary-container": "#f26500",
+                    "on-tertiary": "#561f00",
+                    "surface-variant": "#333537",
+                    "secondary-fixed-dim": "#bbc7dd",
+                    "tertiary-fixed-dim": "#ffb693",
+                    "on-primary": "#00315d",
+                    "tertiary": "#ffb693",
+                    "on-surface": "#e2e2e5",
+                    "inverse-primary": "#0060ab",
+                    "on-tertiary-container": "#4c1a00",
+                    "primary-container": "#1493ff",
+                    "background": "#121416",
+                    "surface-container-high": "#282a2c",
+                    "secondary-fixed": "#d7e3fa",
+                    "on-background": "#e2e2e5",
+                    "surface-container-lowest": "#0c0e10",
+                    "on-primary-fixed": "#001c39",
+                    "on-error-container": "#ffdad6",
+                    "primary-fixed-dim": "#a3c9ff",
+                    "surface-container-highest": "#333537",
+                    "secondary-container": "#3c475a",
+                    "inverse-surface": "#e2e2e5",
+                    "surface-container-low": "#1a1c1e",
+                    "on-tertiary-fixed": "#351000",
+                    "on-secondary-container": "#aab6cb",
+                    "tertiary-fixed": "#ffdbcc",
+                    "on-primary-fixed-variant": "#004883"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-overlay {
+            background: rgba(51, 53, 55, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .technical-grid {
+            background-image: radial-gradient(circle at 1px 1px, #414755 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#121416] flex justify-between items-center px-12 h-20 w-full">
+<div class="text-2xl font-bold tracking-widest text-[#a3c9ff] font-['Space_Grotesk'] uppercase tracking-tighter">NEXATECH</div>
+<nav class="hidden md:flex gap-12 items-center">
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter text-slate-400 hover:text-white transition-colors" href="#">Capabilities</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter text-[#a3c9ff] border-b-2 border-[#a3c9ff] pb-1" href="#">Specialized Solutions</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter text-slate-400 hover:text-white transition-colors" href="#">About</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 font-headline font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all duration-150 active:scale-95">
+            Request Quote
+        </button>
+</header>
+<main class="pt-20">
+<!-- Hero Section: Specialized Solutions -->
+<section class="relative h-[716px] flex items-end px-12 pb-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-50 grayscale" data-alt="Close-up macro photography of high-precision CNC machined titanium components with architectural lighting and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNzlxyn5Jmz67zSruzgN8aaonchMjNQH7QOz3orDJpyfwJE9qXLdXNPbxncrS68kDk5PZqGy1xvYe2NfuMdAnqQOgnCvX8DL97-hOn6avl3j7NTEUTnQsACpvdfsFpDWKlVVSYAqPAwid0nlbXycMs_yHBAz1esrvyxi7Df5jsq9IyMuZLnP9XVgdWdg6-tOFpbMtXO8GW2PbJnoF31zrnMOoVp4_6II4YooSsz9ujK7gP2T89seDHBIAel96ARTabYCZbK0fPLhbF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<div class="flex items-center gap-4 mb-6">
+<span class="w-12 h-[2px] bg-primary"></span>
+<span class="font-label text-xs tracking-[0.3em] text-primary uppercase">Sector: Advanced Manufacturing</span>
+</div>
+<h1 class="font-headline text-7xl md:text-8xl font-bold leading-[0.9] tracking-tighter uppercase mb-8">
+                    Specialized<br/>Solutions
+                </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                    Custom-engineered tooling and advanced material science for high-stakes environments. From micron-accurate fixtures to flame-retardant masterbatches.
+                </p>
+</div>
+<!-- Technical Overlay Signature -->
+<div class="absolute bottom-12 right-12 glass-overlay p-6 border border-outline-variant/30 hidden lg:block">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 0;">filter_center_focus</span>
+<span class="font-label text-[10px] text-outline uppercase tracking-widest">System_ID: NT-882-SPEC</span>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between gap-12 border-b border-outline-variant/20 pb-1">
+<span class="font-label text-[10px] text-outline uppercase">Coordinate_X</span>
+<span class="font-label text-[10px] text-on-surface">40.7128° N</span>
+</div>
+<div class="flex justify-between gap-12 border-b border-outline-variant/20 pb-1">
+<span class="font-label text-[10px] text-outline uppercase">Coordinate_Y</span>
+<span class="font-label text-[10px] text-on-surface">74.0060° W</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Precision Tooling Section: Bento Grid -->
+<section class="px-12 py-32 bg-surface-container-low technical-grid">
+<div class="mb-20">
+<h2 class="font-headline text-4xl font-bold uppercase tracking-tighter mb-4">Precision Tooling &amp; Fixturing</h2>
+<div class="w-24 h-1 bg-tertiary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Large Feature: Custom Jigs -->
+<div class="md:col-span-8 group relative bg-surface-container-highest overflow-hidden">
+<div class="p-12 relative z-10 flex flex-col h-full">
+<span class="font-label text-xs text-primary mb-4 tracking-widest uppercase">Precision Assembly</span>
+<h3 class="font-headline text-5xl font-bold uppercase tracking-tighter mb-6">Custom Jigs &amp; Fixtures</h3>
+<p class="text-on-surface-variant max-w-md mb-auto leading-relaxed">
+                            Engineered for zero-fail assembly lines. Our jigs maintain tolerances within +/- 0.005mm, utilizing aerospace-grade alloys and integrated sensory feedback.
+                        </p>
+<div class="mt-12 flex gap-8">
+<div>
+<span class="block font-headline text-3xl font-bold text-white">0.005mm</span>
+<span class="font-label text-[10px] text-outline uppercase tracking-widest">Tolerance Level</span>
+</div>
+<div>
+<span class="block font-headline text-3xl font-bold text-white">Grade 5</span>
+<span class="font-label text-[10px] text-outline uppercase tracking-widest">Titanium Substrate</span>
+</div>
+</div>
+</div>
+<img class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:scale-105 transition-transform duration-500" data-alt="Ultra close up of a custom mechanical jig with blue laser reflection on polished metal surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNEBnbuTpOa5_W-RamsT2PAm7BUFNzW34VlrqgZfjXf-IpgZZ1F1H1sJvFKcH0VakXMg9BLE4B-CQC6vfs4QcX1nIm-wleWV1cvNUizjggBSKCgslT2isoh6rNChF1yermxXPZF-1QIBfKIdmZHDLQaU5NPiLNPIjMv3aojhWfgNhmP_dQd0PFVygxsX6y374I0N59MWqd9qbUyq7-QUX3cMmEE1eM8DeEtONQttrhuB-MAlVVz5LGGT-yc5wWBKkgs0iaP_WTFmUT"/>
+</div>
+<!-- Secondary: Gauges -->
+<div class="md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6">straighten</span>
+<h3 class="font-headline text-3xl font-bold uppercase tracking-tighter mb-4">Verification Gauges</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Pass/Fail go-no-go gauges calibrated to ISO 17025 standards. Hardened steel construction for high-volume inspection.
+                        </p>
+</div>
+<div class="pt-8 border-t border-outline-variant/30 flex justify-between items-center">
+<span class="font-label text-[10px] text-outline uppercase tracking-widest">Calibration: Annual</span>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Specialized Materials: Master Batches -->
+<div class="md:col-span-4 bg-surface-container p-8 flex flex-col border-l-4 border-primary">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-tighter mb-4 text-primary">Master Batches</h3>
+<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">
+                        High-performance polymer additives for demanding industrial applications. Custom coloration and chemical enhancement.
+                    </p>
+<ul class="space-y-4 font-label text-[11px] uppercase tracking-widest text-on-surface">
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-primary"></span> UV Stabilization
+                        </li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-primary"></span> Anti-Static Properties
+                        </li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-primary"></span> Thermal Conductivity
+                        </li>
+</ul>
+</div>
+<!-- Battery Tech: Sustainability/Flame Retardant -->
+<div class="md:col-span-8 bg-surface-container-highest relative overflow-hidden flex flex-col md:flex-row">
+<div class="flex-1 p-10 z-10">
+<div class="bg-tertiary/10 text-tertiary px-3 py-1 inline-block font-label text-[10px] tracking-widest uppercase mb-6 border border-tertiary/30">
+                            EV Critical Component
+                        </div>
+<h3 class="font-headline text-4xl font-bold uppercase tracking-tighter mb-4">Flame Retardant Materials</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-w-sm">
+                            Proprietary material solutions designed for EV battery casings. V-0 rating compliance with halogen-free sustainable composition.
+                        </p>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-label text-xs uppercase tracking-widest font-bold">UL 94 V-0 Certified</span>
+</div>
+</div>
+<div class="flex-1 min-h-[300px] relative">
+<img class="absolute inset-0 w-full h-full object-cover grayscale brightness-75" data-alt="Internal view of an electric vehicle battery pack with orange high-voltage cables and metallic cooling fins" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTvpd2FS9pDVdx2n7DRLBFX2lzbuMKA75cXusuj_J4Ve_YVNF76rYQMuVHcX0hya_fSbRq-DOITIW8s1SuU_bNMdOLC6jL2gKPcfGKKbqF1QBQXtiza3V2FmhlYFs3HnYRziYwacwgYX7RIJ2hNbSwakwMigDMWHqhdgu_etExFKLMOw338IyEGyXA4XKwu--95rk3112wL-kvCVQ7Sb77HwhBo8a1Lk8hPA4y914M-EtIqJgJNoGpSGnsZlBFzL5eZrwkU7L3Bz31"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Sustainability Commitment -->
+<section class="py-32 px-12 bg-surface">
+<div class="flex flex-col md:flex-row gap-20 items-center">
+<div class="w-full md:w-1/2">
+<h2 class="font-headline text-6xl font-bold uppercase tracking-tighter leading-none mb-8">Engineering for<br/>A Neutral Future</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-10">
+                        Nexatech is committed to circular engineering. 40% of our specialized polymer solutions now utilize post-industrial recycled content without compromising structural integrity or precision.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-6">
+<span class="font-headline text-4xl font-bold text-primary">40%</span>
+<span class="block font-label text-[10px] text-outline uppercase mt-2 tracking-widest">Recycled Content</span>
+</div>
+<div class="bg-surface-container-low p-6">
+<span class="font-headline text-4xl font-bold text-primary">-28%</span>
+<span class="block font-label text-[10px] text-outline uppercase mt-2 tracking-widest">Carbon Footprint</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 aspect-square bg-surface-container-highest relative p-12 overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="Macro abstract shot of bio-polymer resin pellets in various neutral tones flowing like sand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9l4YXJqguYcOTIGUZ46os4ynhaTpCIINPElAuTU0efpGxfJriUh8cbyWhi6HS3F113J2sAuYclBn7qdBrTdZffQxi5aReKfhx8Im2-TeNBeTF7idI3qdzVaYHSHFGO7XmAacFWiPBqpNxCsuU9AhTrc2Fh00aHk78Rd0NqJmKhclfsS5KlZl8qecGK-vqqJFe9_ya0Du0-9qmCOdciXwDLkH5PXnymGUzkuCRqRBRvyc5Txus1sma8cIc_aLXIOhC85dP8pYhdQ7Q"/>
+<div class="relative h-full flex flex-col justify-between border border-primary/20 p-8 glass-overlay">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary text-5xl">eco</span>
+<span class="font-label text-xs text-primary uppercase tracking-widest">Eco-Spec 2.0</span>
+</div>
+<div class="space-y-4">
+<h4 class="font-headline text-2xl font-bold uppercase tracking-widest">Sustainable Substrate</h4>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest leading-relaxed">
+                                Validation: ISO 14001:2015<br/>
+                                Material: Recycled PA66 + Glass Fiber<br/>
+                                Status: Operational Ready
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Downloads Section -->
+<section class="py-32 px-12 bg-surface-container-low border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-4xl font-bold uppercase tracking-tighter mb-2">Technical Repository</h2>
+<p class="font-label text-xs text-outline uppercase tracking-widest">CAD Models, Whitepapers &amp; Specifications</p>
+</div>
+<button class="hidden md:block font-label text-[10px] text-primary uppercase tracking-[0.3em] border-b border-primary pb-1 hover:text-white hover:border-white transition-all">
+                        View All Documentation
+                    </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<!-- Download Card 1 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-colors group cursor-pointer border-r border-outline-variant/10">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">description</span>
+<span class="font-label text-[10px] text-outline">PDF | 4.2 MB</span>
+</div>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter mb-4 group-hover:text-primary transition-colors">EV Battery Flame Retardant Whitepaper</h4>
+<p class="text-on-surface-variant text-xs leading-relaxed mb-8">Detailed analysis of thermal runaway suppression in high-density lithium cells.</p>
+<div class="flex items-center gap-2 font-label text-[10px] text-outline uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">download</span> Download Now
+                        </div>
+</div>
+<!-- Download Card 2 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-colors group cursor-pointer border-r border-outline-variant/10">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">deployed_code</span>
+<span class="font-label text-[10px] text-outline">STEP | 12.8 MB</span>
+</div>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter mb-4 group-hover:text-primary transition-colors">Standard Jig Assembly CAD (STEP)</h4>
+<p class="text-on-surface-variant text-xs leading-relaxed mb-8">Universal fixture base models for modular production line integration.</p>
+<div class="flex items-center gap-2 font-label text-[10px] text-outline uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">download</span> Download Now
+                        </div>
+</div>
+<!-- Download Card 3 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-colors group cursor-pointer">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label text-[10px] text-outline">XLSX | 1.1 MB</span>
+</div>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter mb-4 group-hover:text-primary transition-colors">Material Compatibility Matrix</h4>
+<p class="text-on-surface-variant text-xs leading-relaxed mb-8">Full chemical resistance data for custom masterbatch formulations.</p>
+<div class="flex items-center gap-2 font-label text-[10px] text-outline uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">download</span> Download Now
+                        </div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#333537]/20 bg-[#121416] grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-full">
+<div class="flex flex-col gap-6">
+<div class="text-lg font-black text-white font-headline tracking-widest">NEXATECH ENGINEERING</div>
+<p class="text-slate-500 font-['Inter'] text-[12px] tracking-widest uppercase leading-relaxed">
+                Precision assured through micron-level accuracy and advanced material science.
+            </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<a class="block font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">ISO 9001 Certified</a>
+<a class="block font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">AS9100D</a>
+<a class="block font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Global Offices</a>
+</div>
+<div class="space-y-4">
+<a class="block font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Privacy Protocol</a>
+<a class="block font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Technical Specs</a>
+</div>
+</div>
+<div class="flex flex-col justify-between items-end">
+<div class="font-['Inter'] text-[12px] tracking-widest uppercase text-slate-500 text-right">
+                © 2024 NEXATECH ENGINEERING. PRECISION ASSURED.
+            </div>
+<div class="flex gap-6 mt-8">
+<span class="material-symbols-outlined text-slate-500 hover:text-[#a3c9ff] cursor-pointer">share</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-[#a3c9ff] cursor-pointer">lan</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-[#a3c9ff] cursor-pointer">settings_suggest</span>
+</div>
+</div>
+</footer>
+</body></html>

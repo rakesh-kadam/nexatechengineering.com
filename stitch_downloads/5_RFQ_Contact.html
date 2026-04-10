@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#1e2022",
+                        "outline": "#8b90a0",
+                        "surface-bright": "#37393b",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#a3c9ff",
+                        "surface": "#121416",
+                        "on-secondary-fixed": "#101c2c",
+                        "secondary": "#bbc7dd",
+                        "error-container": "#93000a",
+                        "primary": "#a3c9ff",
+                        "primary-fixed": "#d3e3ff",
+                        "on-secondary": "#253142",
+                        "on-primary-container": "#002a51",
+                        "on-surface-variant": "#c1c6d7",
+                        "surface-dim": "#121416",
+                        "outline-variant": "#414755",
+                        "on-tertiary-fixed-variant": "#7a3000",
+                        "on-error": "#690005",
+                        "inverse-on-surface": "#2f3133",
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "tertiary-container": "#f26500",
+                        "on-tertiary": "#561f00",
+                        "surface-variant": "#333537",
+                        "secondary-fixed-dim": "#bbc7dd",
+                        "tertiary-fixed-dim": "#ffb693",
+                        "on-primary": "#00315d",
+                        "tertiary": "#ffb693",
+                        "on-surface": "#e2e2e5",
+                        "inverse-primary": "#0060ab",
+                        "on-tertiary-container": "#4c1a00",
+                        "primary-container": "#1493ff",
+                        "background": "#121416",
+                        "surface-container-high": "#282a2c",
+                        "secondary-fixed": "#d7e3fa",
+                        "on-background": "#e2e2e5",
+                        "surface-container-lowest": "#0c0e10",
+                        "on-primary-fixed": "#001c39",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#a3c9ff",
+                        "surface-container-highest": "#333537",
+                        "secondary-container": "#3c475a",
+                        "inverse-surface": "#e2e2e5",
+                        "surface-container-low": "#1a1c1e",
+                        "on-tertiary-fixed": "#351000",
+                        "on-secondary-container": "#aab6cb",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-primary-fixed-variant": "#004883"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #121416;
+            color: #e2e2e5;
+            font-family: 'Inter', sans-serif;
+        }
+        .technical-overlay {
+            backdrop-filter: blur(10px);
+            background-color: rgba(51, 53, 55, 0.6);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#121416] text-[#a3c9ff] flex justify-between items-center px-12 h-20 w-full font-['Space_Grotesk'] uppercase tracking-tighter">
+<div class="text-2xl font-bold tracking-widest text-[#a3c9ff]">NEXATECH</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Capabilities</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Specialized Solutions</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">About</a>
+</nav>
+<button class="bg-[#a3c9ff] text-[#00315d] px-6 py-2 font-bold tracking-widest text-sm hover:bg-[#1493ff] transition-all duration-150 active:scale-95">
+            REQUEST QUOTE
+        </button>
+</header>
+<main class="pt-32 pb-24 px-12 max-w-[1440px] mx-auto">
+<!-- Hero Section & Intro -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-32">
+<div class="md:col-span-7">
+<p class="font-label text-xs tracking-[0.3em] text-primary mb-6 uppercase">System Phase: Engagement</p>
+<h1 class="font-headline text-6xl md:text-8xl font-bold leading-[0.9] tracking-tighter mb-8 text-on-surface">
+                    PRECISION <br/> PROCUREMENT.
+                </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                    Initiate the manufacturing protocol. Our engineers review all technical schematics within 24 hours of submission.
+                </p>
+</div>
+<div class="md:col-span-5 flex flex-col justify-end">
+<div class="p-8 bg-surface-container-low border-l-4 border-primary">
+<p class="font-label text-[10px] text-outline mb-2 uppercase">Current Tolerance Standard</p>
+<p class="font-headline text-3xl font-medium text-on-surface">±0.001MM</p>
+<div class="mt-4 flex gap-4 text-[10px] font-label text-outline uppercase tracking-widest">
+<span>ISO 9001</span>
+<span>AS9100D</span>
+<span>ITAR REGISTERED</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main RFQ Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Left: RFQ Form -->
+<section class="lg:col-span-7 bg-surface-container-low p-1 bg-gradient-to-br from-outline-variant/20 to-transparent">
+<div class="bg-surface-container-lowest p-12">
+<h2 class="font-headline text-3xl font-bold mb-12 flex items-center gap-4">
+<span class="w-8 h-[2px] bg-primary"></span>
+                        REQUEST FOR QUOTE
+                    </h2>
+<form class="space-y-12">
+<!-- Technical Specs Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<div class="flex flex-col">
+<label class="font-label text-[10px] text-outline uppercase tracking-widest mb-2">Project Reference</label>
+<input class="bg-surface-container-high border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-on-surface p-4 placeholder:text-outline-variant transition-colors" placeholder="E.G. AER-099-TX" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label text-[10px] text-outline uppercase tracking-widest mb-2">Material Specification</label>
+<select class="bg-surface-container-high border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-on-surface p-4 transition-colors">
+<option>TITANIUM GRADE 5 (6AL-4V)</option>
+<option>ALUMINUM 7075-T6</option>
+<option>STAINLESS STEEL 316L</option>
+<option>INCONEL 718</option>
+<option>PEEK (ENGINEERING POLYMER)</option>
+</select>
+</div>
+</div>
+<!-- CAD Upload Area -->
+<div class="relative group">
+<label class="font-label text-[10px] text-outline uppercase tracking-widest mb-4 block">CAD / PDF Documentation Upload</label>
+<div class="border-2 border-dashed border-outline-variant bg-surface-container-low p-12 text-center group-hover:border-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-outline mb-4 group-hover:text-primary" data-icon="cloud_upload">cloud_upload</span>
+<p class="text-sm font-label text-on-surface-variant">DRAG &amp; DROP TECHNICAL DRAWINGS (.STEP, .IGES, .PDF)</p>
+<p class="text-[10px] text-outline mt-2 tracking-widest uppercase">Max file size: 500MB</p>
+</div>
+</div>
+<!-- Manufacturing Details -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col">
+<label class="font-label text-[10px] text-outline uppercase tracking-widest mb-2">Quantity</label>
+<input class="bg-surface-container-high border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-on-surface p-4 transition-colors" type="number" value="1"/>
+</div>
+<div class="flex flex-col md:col-span-2">
+<label class="font-label text-[10px] text-outline uppercase tracking-widest mb-2">Surface Finish Required</label>
+<input class="bg-surface-container-high border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-on-surface p-4 transition-colors" placeholder="E.G. ANODIZED TYPE II CLEAR" type="text"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-label text-[10px] text-outline uppercase tracking-widest mb-2">Technical Notes / Special Requirements</label>
+<textarea class="bg-surface-container-high border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-on-surface p-4 transition-colors" placeholder="ADDITIONAL TOLERANCE DATA OR COMPLIANCE NOTES..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-headline font-bold py-6 tracking-[0.2em] hover:bg-primary-container transition-all flex justify-center items-center gap-3 active:scale-[0.98]" type="submit">
+                            TRANSMIT SPECIFICATIONS
+                            <span class="material-symbols-outlined text-lg" data-icon="send">send</span>
+</button>
+</form>
+</div>
+</section>
+<!-- Right: Global Presence & Contacts -->
+<section class="lg:col-span-5 space-y-16">
+<!-- Map Card -->
+<div class="relative bg-surface-container-low overflow-hidden">
+<div class="absolute top-4 left-4 z-10 technical-overlay px-3 py-1 flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="font-label text-[10px] tracking-widest text-on-surface">LIVE GLOBAL NETWORK</span>
+</div>
+<img class="w-full h-[400px] object-cover grayscale opacity-50 mix-blend-screen" data-alt="monochrome satellite view map of the world with highlighted tech hubs and connecting nodes in glowing blue" data-location="Global Offices" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkHtAL_3M7fFhzXmL71L2NJR9xJE5Tx_ckd_5Q-VbjTtLpdPV03DU_-c2UvKLEto_pmrj0fO0fVqUpUnJb01eyXIWpr0fN6jlReQCcDcLUb3P-4vgp63mfKfKiJSUBg4qK9k7LPelt7oeebMPGGoMCbFbnmcN7CQOgXV0lgvLW_pn2NGLBGF7aoOWlv8J7ag4B_eQR1BobzpmqegpNp_SlLihCEHm8Kia7fBj-7CzjctCIrWAy2NXBDnrO-qRiLO8j9r-8RR5adDcy"/>
+<div class="absolute bottom-4 right-4 z-10 flex gap-2">
+<div class="technical-overlay p-4 border-l-2 border-primary">
+<p class="font-label text-[10px] text-outline mb-1">X: 142.99</p>
+<p class="font-label text-[10px] text-outline">Y: 28.001</p>
+</div>
+</div>
+</div>
+<!-- Locations List -->
+<div class="space-y-8">
+<h3 class="font-headline text-xl font-bold tracking-wider text-primary">STRATEGIC OPERATIONS</h3>
+<div class="group border-b border-outline-variant/30 pb-8 hover:border-primary transition-colors">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h4 class="font-headline text-lg font-bold">ZURICH HQ</h4>
+<p class="font-label text-[10px] text-tertiary tracking-widest mb-4">CENTRAL COMMAND</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="north_east">north_east</span>
+</div>
+<div class="font-body text-sm text-on-surface-variant space-y-1">
+<p>Schaffhauserstrasse 550, 8052 Zürich, Switzerland</p>
+<p>+41 44 317 21 11</p>
+</div>
+</div>
+<div class="group border-b border-outline-variant/30 pb-8 hover:border-primary transition-colors">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h4 class="font-headline text-lg font-bold">SINGAPORE HUB</h4>
+<p class="font-label text-[10px] text-outline tracking-widest mb-4">APAC MANUFACTURING</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="north_east">north_east</span>
+</div>
+<div class="font-body text-sm text-on-surface-variant space-y-1">
+<p>12 Marina Blvd, MBFC Tower 3, Singapore 018982</p>
+<p>+65 6833 3333</p>
+</div>
+</div>
+<div class="group border-b border-outline-variant/30 pb-8 hover:border-primary transition-colors">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h4 class="font-headline text-lg font-bold">DETROIT LAB</h4>
+<p class="font-label text-[10px] text-outline tracking-widest mb-4">R&amp;D / PROTOTYPING</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="north_east">north_east</span>
+</div>
+<div class="font-body text-sm text-on-surface-variant space-y-1">
+<p>440 Burroughs St, Detroit, MI 48202, USA</p>
+<p>+1 313 555 0199</p>
+</div>
+</div>
+</div>
+<!-- Emergency Support -->
+<div class="bg-surface-container-highest p-8 border-t-2 border-tertiary">
+<p class="font-label text-[10px] text-tertiary tracking-[0.3em] mb-4 uppercase">Critical Failure Support</p>
+<h4 class="font-headline text-xl font-bold mb-4">24/7 TECHNICAL HOTLINE</h4>
+<p class="text-on-surface-variant text-sm mb-6">For immediate aerospace or medical component contingencies.</p>
+<a class="text-2xl font-headline font-bold text-on-surface hover:text-tertiary transition-colors" href="tel:0000">0800-NEXA-TECH</a>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#333537]/20 bg-[#121416] text-[#a3c9ff] font-['Inter'] text-[12px] tracking-widest uppercase">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-full">
+<div class="space-y-6">
+<div class="text-lg font-black text-white">NEXATECH</div>
+<p class="normal-case text-slate-500 tracking-normal text-sm max-w-xs leading-relaxed">
+                    Engineering the future through micron-level accuracy and uncompromising material science.
+                </p>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<a class="text-slate-500 hover:text-[#ffb693] transition-colors" href="#">ISO 9001 Certified</a>
+<a class="text-slate-500 hover:text-[#ffb693] transition-colors" href="#">AS9100D</a>
+<a class="text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Global Offices</a>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<a class="text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Privacy Protocol</a>
+<a class="text-slate-500 hover:text-[#ffb693] transition-colors" href="#">Technical Specs</a>
+<p class="text-slate-600 mt-4">© 2024 NEXATECH ENGINEERING. PRECISION ASSURED.</p>
+</div>
+</div>
+</footer>
+</body></html>
